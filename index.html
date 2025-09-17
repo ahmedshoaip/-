@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/bootstrap-5.3.2-dist/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <title>Document</title>
+</head>
+<body>
+
+ <div class="dropdown bg-info">
+  <button class="btn btn-secondary  m-2" type="button" id="countryDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+    اختر الدولة
+  </button>
+  <ul class="dropdown-menu" aria-labelledby="countryDropdown">
+    <li><a class="dropdown-item" href="#" data-value="Egypt">مصر</a></li>
+    <li><a class="dropdown-item" href="#" data-value="Iraq">العراق</a></li>
+    <li><a class="dropdown-item" href="#" data-value="Saudi">السعودية</a></li>
+  </ul>
+</div class="body-color" style="    background-color: white;
+    width: 80%;
+    margin: auto;
+    padding: 50px 0px">
+<div class="title">  
+  <h1 id="mainTitle" class="text-center" >مواقيت الصلاة في مدن مصر</h1>
+</div>
+
+<div class="prayerTims mt-5">
+ <div class="container  d-flex" id="containerPrayer" style="flex-wrap: wrap;
+    justify-content: center;">
+ </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="css/bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js/main.js"></script>
+</body>
+</html>
